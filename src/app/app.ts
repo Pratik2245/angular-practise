@@ -1,12 +1,21 @@
+import { CommonModule } from '@angular/common';
 import { Component, signal } from '@angular/core';
+import { FormsModule } from '@angular/forms';
 import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, FormsModule, CommonModule],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
   protected readonly title = signal('practise');
+  firstName: string = "";
+
+  quantity: number = 0;
+  price = 5;
+
+  //common module is used for this
+  names = ['Jani', 'Hege', 'Kai'];
 }
